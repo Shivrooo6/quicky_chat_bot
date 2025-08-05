@@ -1,0 +1,7 @@
+pyaudio
+pvporcupine
+pyttsx3
+SpeechRecognition
+googlesearch-python
+whisper
+torch
